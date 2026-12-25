@@ -33,5 +33,5 @@ I am a Year 1 Computer Science (Software Engineering) student at CADT in Phnom P
 | Markdown | Designing clean, readable documentation for my repository |
 
 ## Contact
-- GitHub: [github.com/rothasochhat](https://github.com/rtv-maximus)
-- Telegram: [@rotha_sochhat](https://t.me/san_ratanak_vichet)
+- GitHub: [github.com/san_ratanak_vichet](https://github.com/rtv-maximus)
+- Telegram: [@san_ratanak_vichet](https://t.me/san_ratanak_vichet)
